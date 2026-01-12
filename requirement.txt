@@ -3,3 +3,5 @@ scapy
 pyshark
 pandas
 matplotlib
+pymongo
+dnspython
